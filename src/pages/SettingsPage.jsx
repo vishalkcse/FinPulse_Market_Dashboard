@@ -217,11 +217,11 @@ export function SettingsPage() {
         <div className="flex items-center gap-3 mb-4">
           <Shield className="w-5 h-5 text-blue-600" />
           <h3 className="text-lg font-semibold text-gray-900 dark:text-white">
-            Workspace Authorship
+            Workspace Credits
           </h3>
         </div>
         <p className="text-sm text-gray-600 dark:text-gray-300">
-          FinPulse Market Dashboard · Built and maintained by <strong>Vishal Kumar</strong>. All
+          FinPulse Market Dashboard · Designed by <strong>Vishal Kumar</strong>. All
           preferences, watchlist pins, paper trades, and notes are stored locally in your browser.
         </p>
       </div>

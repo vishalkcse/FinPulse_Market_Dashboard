@@ -126,7 +126,7 @@ export function Sidebar({ currency, onCurrencyChange, isOpen, onClose }) {
         </div>
 
         <p className="text-[11px] text-gray-400 dark:text-gray-500 px-2 pt-1 border-t border-gray-100 dark:border-gray-800">
-          Author: Vishal Kumar
+          Designed by Vishal Kumar
         </p>
       </div>
     </aside>
